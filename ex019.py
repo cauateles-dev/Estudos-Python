@@ -1,0 +1,6 @@
+nome = str(input('Digite o seu nome completo:')).strip()
+print('O seu nome maiúsculo fica:{}'.format(nome.upper()))
+print('O seu nome minúsculo fica:{}'.format(nome.lower()))
+print('O seu nome possui {} letras'.format(len(nome)-nome.count(' ')))
+separa = nome.split()
+print('O seu primeiro nome possui {} letras'.format(len(separa[0])))

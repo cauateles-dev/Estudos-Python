@@ -1,0 +1,7 @@
+n= input('Digite algo: ')
+print('Isto é um número?',n.isnumeric())
+print('Isto é uma letra?',n.isalpha())
+print('Isto é alfanumérico?',n.isalnum())
+print('Isto é uma palavra totalmente maiúscula?',n.isupper())
+print('Isto é uma palavra totalmente minúscula?',n.islower())
+print('Isto é uma palavra capitalizada?',n.istitle())

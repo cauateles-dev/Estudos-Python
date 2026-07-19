@@ -1,0 +1,5 @@
+preço = float(input('Digite o preço atual da mensalidade:R$ '))
+novo = preço-(preço*5/100)
+juros = preço+(preço*8/100)
+print ('A mensalidade que antes custava {:.2f}, passará a custar {:.2f} ,devido ao reajuste de 5%'.format(preço,novo))
+print ('Mas caso você prefira parcelar a mensalidade , ela passará a custar {:.2f} devido ao parcelamento'.format(juros))
